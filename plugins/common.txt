@@ -242,7 +242,6 @@ luci-app-diskman
 luci-app-fan
 luci-app-firewall
 luci-app-footstrap-files
-luci-app-nikki
 luci-app-oui
 luci-app-package-manager
 luci-app-partexp
@@ -275,7 +274,6 @@ luci-proto-ipv6
 luci-proto-ppp
 luci-theme-bootstrap
 luci-theme-zwrt
-mihomo
 minicom
 miniupnpd-nftables
 mkf2fs
@@ -288,7 +286,6 @@ nginx-mod-luci
 nginx-mod-ubus
 nginx-ssl
 nginx-ssl-util
-nikki
 node127
 ntfs3-mount
 odhcp6c
@@ -351,3 +348,6 @@ yq
 zlib
 zram-swap
 luci-app-passwall2
+luci-app-ksmbd
+luci-app-sqm
+iperf3
