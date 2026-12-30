@@ -350,3 +350,4 @@ xtables-nft
 yq
 zlib
 zram-swap
+luci-app-passwall2
